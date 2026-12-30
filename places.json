@@ -1,0 +1,655 @@
+{
+ "city": "المدينة المنورة",
+ "updated": "2026-12-29",
+ "source": "https://madinah.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "nabawi",
+   "name": "المسجد النبوي",
+   "area": "المنطقة المركزية",
+   "about": "10 مآذن وقباب تمشي وسقف يفتح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/prophets-mosque.html",
+   "geo": [
+    24.46833,
+    39.61083
+   ]
+  },
+  {
+   "id": "rawdah",
+   "name": "الروضة الشريفة",
+   "area": "داخل المسجد النبوي",
+   "about": "بين بيته ﷺ ومنبره",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/rawdah.html",
+   "note": "بموعد مسبق عبر نسك، وللرجال والنساء أوقات مختلفة"
+  },
+  {
+   "id": "baqi",
+   "name": "بقيع الغرقد",
+   "area": "جنوب شرق المسجد النبوي",
+   "about": "مقبرة أهل المدينة من أول الإسلام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%82%D9%8A%D8%B9%20%D8%A7%D9%84%D8%BA%D8%B1%D9%82%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/baqi.html"
+  },
+  {
+   "id": "ghamama",
+   "name": "مسجد الغمامة",
+   "area": "جنوب غرب المسجد النبوي",
+   "about": "كان ساحة مكشوفة لصلاة العيد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%BA%D9%85%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/prophets-mosque.html",
+   "geo": [
+    24.465768,
+    39.606897
+   ]
+  },
+  {
+   "id": "safiyyah",
+   "name": "متحف وبستان الصافية",
+   "area": "جنوب المسجد النبوي، باتجاه باب السلام",
+   "about": "بستان نخيل فوق ومتحف تحت الأرض",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D9%88%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "seerah-museum",
+   "name": "المتحف الدولي للسيرة النبوية",
+   "area": "الجهة الجنوبية من المسجد النبوي",
+   "about": "25 جناحًا على باب المسجد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%20%D9%84%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/museums.html"
+  },
+  {
+   "id": "saqifah",
+   "name": "سقيفة بني ساعدة",
+   "area": "شمال غرب المسجد النبوي",
+   "about": "حديقة هادئة بدأت فيها الخلافة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%82%D9%8A%D9%81%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/prophets-mosque.html"
+  },
+  {
+   "id": "hejaz-station",
+   "name": "محطة سكة حديد الحجاز",
+   "area": "العنبرية، نحو كيلومتر غرب المسجد النبوي",
+   "about": "آخر محطة في خط قادم من دمشق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%B7%D8%A9%20%D8%B3%D9%83%D8%A9%20%D8%AD%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/hejaz-railway.html",
+   "note": "السبت إلى الخميس، 8 صباحًا إلى 1 ظهرًا و4 إلى 9 مساءً، الدخول مجاني",
+   "geo": [
+    24.4616694,
+    39.6001917
+   ]
+  },
+  {
+   "id": "alhayy",
+   "name": "مشروع الحي في المغيسلة",
+   "area": "حي المغيسلة، جنوب غرب المسجد النبوي",
+   "about": "مطاعم وساحات في بيوت مدينية مرممة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/al-hayy.html",
+   "note": "الممرات مفتوحة طوال اليوم، ولكل مطعم ساعاته",
+   "geo": [
+    24.457905,
+    39.601476
+   ]
+  },
+  {
+   "id": "quba",
+   "name": "مسجد قباء",
+   "area": "حي قباء، جنوب المسجد النبوي بنحو 3.5 كم",
+   "about": "أول مسجد بُني في الإسلام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quba-mosque.html",
+   "geo": [
+    24.43917,
+    39.61722
+   ]
+  },
+  {
+   "id": "quba-avenue",
+   "name": "جادة قباء",
+   "area": "بين مسجد قباء والمسجد النبوي",
+   "about": "3 كيلومترات للمشاة بدون سيارات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D8%AF%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quba-avenue.html",
+   "note": "ممشى مفتوح، والمحلات أغلبها مساءً",
+   "geo": [
+    24.459563,
+    39.607937
+   ]
+  },
+  {
+   "id": "jumuah",
+   "name": "مسجد الجمعة",
+   "area": "وادي رانوناء، شمال قباء بنحو 900 متر",
+   "about": "أول جمعة بعد الهجرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quba-avenue.html",
+   "geo": [
+    24.4455,
+    39.615333
+   ]
+  },
+  {
+   "id": "aris",
+   "name": "بئر الخاتم وبستان المستظل",
+   "area": "ملاصق لمسجد قباء",
+   "about": "البئر التي ضاع فيها الخاتم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A7%D8%AA%D9%85%20%D9%88%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B8%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quba-mosque.html",
+   "geo": [
+    24.4392,
+    39.6168
+   ]
+  },
+  {
+   "id": "ghars",
+   "name": "بئر غرس",
+   "area": "شمال شرق مسجد قباء بنحو 1.5 كم",
+   "about": "ماؤها كان يعجب النبي ﷺ",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D8%BA%D8%B1%D8%B3%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quba-mosque.html"
+  },
+  {
+   "id": "uhud",
+   "name": "جبل أحد ومقبرة الشهداء",
+   "area": "شمال المدينة، نحو 4 كم",
+   "about": "جبل يحبنا ونحبه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A3%D8%AD%D8%AF%20%D9%88%D9%85%D9%82%D8%A8%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/uhud.html",
+   "note": "الساحة مفتوحة طوال اليوم",
+   "geo": [
+    24.52177,
+    39.626006
+   ]
+  },
+  {
+   "id": "rumat",
+   "name": "جبل الرماة",
+   "area": "ساحة سيد الشهداء، أمام أحد",
+   "about": "تل صغير غيّر نتيجة معركة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/uhud.html"
+  },
+  {
+   "id": "qiblatayn",
+   "name": "مسجد القبلتين",
+   "area": "طريق خالد بن الوليد، على حرة الوبرة",
+   "about": "صلاة واحدة إلى جهتين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/qiblatayn-khandaq.html",
+   "geo": [
+    24.4840861,
+    39.5789083
+   ]
+  },
+  {
+   "id": "khandaq",
+   "name": "موقع الخندق ومساجد الفتح",
+   "area": "السفح الغربي لجبل سلع",
+   "about": "اسمها السبعة وعددها ستة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%AE%D9%86%D8%AF%D9%82%20%D9%88%D9%85%D8%B3%D8%A7%D8%AC%D8%AF%20%D8%A7%D9%84%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/qiblatayn-khandaq.html"
+  },
+  {
+   "id": "aqiq",
+   "name": "وادي العقيق وقصر عروة",
+   "area": "غرب المدينة، على طريق الميقات",
+   "about": "بيت من القرن الأول تمشي بين غرفه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%82%20%D9%88%D9%82%D8%B5%D8%B1%20%D8%B9%D8%B1%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/miqat.html",
+   "note": "الوادي مفتوح 24 ساعة"
+  },
+  {
+   "id": "miqat",
+   "name": "ميقات ذي الحليفة",
+   "area": "غرب المدينة، نحو 14 كم عن المسجد النبوي",
+   "about": "433 كيلومترًا بينك وبين المسجد الحرام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D9%82%D8%A7%D8%AA%20%D8%B0%D9%8A%20%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/miqat.html",
+   "geo": [
+    24.41409,
+    39.543563
+   ]
+  },
+  {
+   "id": "quran-complex",
+   "name": "مجمع الملك فهد لطباعة المصحف",
+   "area": "حي النخيل، شمال غرب المدينة",
+   "about": "المكان الذي خرج منه مصحفك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/quran-printing-complex.html",
+   "geo": [
+    24.514946,
+    39.540456
+   ]
+  },
+  {
+   "id": "dar-madinah",
+   "name": "متحف دار المدينة",
+   "area": "مدينة المعرفة الاقتصادية، شرق المدينة",
+   "about": "المدينة القديمة كلها في مجسمات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/museums.html",
+   "note": "من 11 صباحًا إلى 6 مساءً حسب موقع روح المدينة"
+  },
+  {
+   "id": "tabbakha",
+   "name": "سوق الطباخة",
+   "area": "طريق قربان",
+   "about": "أكثر من 60 مطعمًا شعبيًا في أزقة ضيقة، كان اسمه سوق الخان. جرّب المنتو بالشطة، والمندي، والكوارع، والسمك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%AE%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "taqmeera",
+   "name": "تقميرة",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "مخبز ومطعم في بيت مديني مرمم عمره نحو 80 سنة. فتوت بالجبن الكريمي والمانجو المخلل، وعيش باللحم، وتعتيمة كاملة، وشاي بالورد والنعناع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Taqmeera%20%D8%AA%D9%82%D9%85%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "saaf",
+   "name": "بيت سعف",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "أكل سعودي بيتي في بيت على الطراز المديني. يفتح من 11 صباحًا إلى 2 بعد منتصف الليل حسب صفحة روح السعودية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bait%20Saaf%20%D8%A8%D9%8A%D8%AA%20%D8%B3%D8%B9%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shoaib",
+   "name": "شعيب",
+   "area": "حي بئر عثمان، شارع سلطانة، وله حضور في مشروع الحي",
+   "about": "مطعم فطور: فول وكبدة وعريكة ومطبق ومقادم. يمر عليك السقا بجرة الماء، تحية لمهنة قديمة ارتبطت بالمسجد النبوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%B9%D9%8A%D8%A8%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abu-usaid",
+   "name": "ريف أبو أسيد",
+   "area": "مزرعة المربد، حي قربان",
+   "about": "فطور تحت النخل وغداء من أكثر من 50 طبقًا محليًا. فيه طيور وساحة ألعاب للأطفال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D9%81%20%D8%A3%D8%A8%D9%88%20%D8%A3%D8%B3%D9%8A%D8%AF%20%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "zaman-jiddi",
+   "name": "زمان جدي",
+   "area": "المدينة المنورة",
+   "about": "ديكور تراثي وأطباق شعبية أشهرها المنسف والكوزي، يناسب لمة العائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B2%D9%85%D8%A7%D9%86%20%D8%AC%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dates-market",
+   "name": "سوق التمور المركزي",
+   "area": "سوق الجملة الجديد، جنوب المدينة",
+   "about": "المكان الذي تقارن فيه أصناف المدينة متجاورة، من العجوة إلى الصفاوي والعنبرة والروثانة. ذق قبل أن تشتري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tomah",
+   "name": "طعمة",
+   "area": "المدينة المنورة",
+   "about": "أكل أهل المدينة على وصفات عائلية ومكونات محلية، ويناسب من يبي يذوق المطبخ المديني على طاولة واحدة. يفتح للعشاء والسهرة، من 5:30 مساءً إلى 3:15 فجرًا حسب صفحة روح السعودية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D8%B9%D9%85%D8%A9%20To%27mah%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abed-yaghmash",
+   "name": "يغمش منتو عابد أصلي",
+   "area": "سوق الطباخة",
+   "about": "من أقدم الأسماء في سوق الطباخة، والناس تقصده للمنتو بالشطة. خذها معك وكمّل لفة السوق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%8A%D8%BA%D9%85%D8%B4%20%D9%85%D9%86%D8%AA%D9%88%20%D8%B9%D8%A7%D8%A8%D8%AF%20%D8%A3%D8%B5%D9%84%D9%8A%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%AE%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fahd-muzayyin",
+   "name": "المعلم فهد المزيّن",
+   "area": "سوق الطباخة",
+   "about": "من أقدم معلمي السمك في المدينة، ومحله داخل سوق الطباخة. اطلب السمك مع الصيادية، ومعه خلطة الطحينة والحمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D9%81%D9%87%D8%AF%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D9%86%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%AE%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bahriya",
+   "name": "البحرية",
+   "area": "طريق الهجرة، حي القصواء",
+   "about": "مطعم سمك عمره 40 سنة حسب نسك، ومعروف بغداء الجمعة بعد الصلاة. جرّب المعدوس، رز وعدس يؤكل مع السمك في الأيام الممطرة، ومعه صلصة الحمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qasim",
+   "name": "قاسم للأكلات الشعبية",
+   "area": "شارع الأمير عبدالمجيد، حي الإسكان، وله فرع على الدائري",
+   "about": "أكل يمني شعبي له في المدينة أكثر من 20 سنة: عريكة ومعصوب ومطبق وقلابات. فرع الحزام يفتح من بعد صلاة الفجر إلى 2 بعد منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D8%A7%D8%B3%D9%85%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ahmadi",
+   "name": "الأحمدي للأكلات الشعبية",
+   "area": "حي العريض",
+   "about": "أكثر من 35 سنة على الفول والكبدة والمقادم والكمونية، وأسعاره أخف من غيره. هو مطعم صباح، يقفل قرابة 12:15 ظهرًا والجمعة أبكر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B6%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hashimiya",
+   "name": "الهاشمية",
+   "area": "حي العريض",
+   "about": "من أقدم مطاعم الفول والعريكة والمقادم في المدينة، ويقدم الفطور والعشاء فقط. مكانه ضيق ويزدحم، فالعائلة الكبيرة ترتاح أكثر لو أخذت طلبها معها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%87%D8%A7%D8%B4%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B6%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "markaz-shabi",
+   "name": "المركاز للمأكولات الشعبية",
+   "area": "حي العريض",
+   "about": "كبدته هي طلب الزباين الأول، ومعها مقادم وتميس ومعصوب. على جدرانه لوحات كبيرة لمشاهد من تاريخ المدينة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A7%D8%B2%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B6%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khalufa",
+   "name": "خلوفة",
+   "area": "حي الدفاع",
+   "about": "محل فول عمره نحو 45 سنة، يقدمه بالزيت أو السمن ومعه عريكة ومعصوب وشاي بالنعناع. فيه صالة للعائلات وجلسة مفتوحة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%AE%D9%84%D9%88%D9%81%D8%A9%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hayy-friday",
+   "name": "سوق الجمعة في الحي",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "سوق شعبي كل جمعة إلى نهاية مارس، يجمع أكلًا تقليديًا ومنتجات محلية وأهل حرف. تلف فيه ثم تكمل بين بيوت الحي المرممة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "haraj-halaqa",
+   "name": "حراج الحلقة",
+   "area": "على نحو 10 دقائق مشي من المسجد النبوي",
+   "about": "سوق خضار وفاكهة مفتوح من أقدم أسواق المدينة، تلقى فيه التمر والعسل المحلي والبهارات. هو سوق صباح، فرح له بعد الفجر والبضاعة أطزج ما تكون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AE%D8%B6%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "habaq",
+   "name": "حبق",
+   "area": "الطريق الفرعي لشارع الملك عبدالله",
+   "about": "ساندويتشات على الفتوت المديني بالتونة أو اللحم، ومعها شاي بنكهات طبيعية. دوران وجلساته هادئة في الغالب، فيناسب فطور على مهل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%A8%D9%82%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20HBQ%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "into-sushi",
+   "name": "إنتو سوشي",
+   "area": "شارع راشد بن المعلى، المغيسلة",
+   "about": "سوشي في بيت مديني عمره أكثر من 90 سنة، يستقبلونك بعصير رمان فيه ورد المدينة. جرّب تتاكي السلمون المتبل ببهارات الفتوت، واسأل عن الجلسة الأرضية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Into%20Sushi%20%D8%A5%D9%86%D8%AA%D9%88%20%D8%B3%D9%88%D8%B4%D9%8A%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kaboun",
+   "name": "كابون",
+   "area": "المدينة المنورة",
+   "about": "فطور في مكان كأنه بيت قديم، بتطريزات يدوية وستائر بيضاء. اطلب التعتيمة المدينية، فيها زيتون ولبنة وجبن أبيض وحلاوة طحينية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D8%A8%D9%88%D9%86%20Kaboun%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aliyat-farms",
+   "name": "مزارع عالية المدينة",
+   "area": "حي العالية، العوالي",
+   "about": "مزارع نخل متصلة ترتبط بمخيريق الذي أوقف مزارعه للنبي ﷺ، وفيها أماكن للمشي وبيع التمر. تأخذ من هناك تمرًا ونعناعًا، وفيها مقهى صغير للمشروبات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "reef-bustan",
+   "name": "ريف البستان",
+   "area": "طريق الأمير عبدالله، حي الشهداء",
+   "about": "بستان فيه نوافير وجلسات مركاز تراثية وشاي مديني وأكلات خفيفة. عند الأطفال ركن طيور وغزلان وأرانب، وعند الكبار محل تمر ومكسرات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qurnfel",
+   "name": "قرنفل",
+   "area": "حي القبلتين، شارع سلطانة",
+   "about": "على أقل من 200 متر من كورنيش وادي العقيق، وشبابيكه تطل على الوادي وجبال الجماوات. فيه جلسة خارجية وركن ألعاب للأطفال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D8%B1%D9%86%D9%81%D9%84%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "awsiyah",
+   "name": "محمية الأوسية",
+   "area": "حي الخاتم، بجوار مسجد قباء",
+   "about": "محمية فيها أكثر من 500 طائر وسواقي ومطر صناعي، وفي وسطها مقهى تحت النخل. يعطونك كيس حب تطعم به الطيور من يدك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "row-farm",
+   "name": "رو فارم",
+   "area": "على 5 دقائق بالسيارة من مسجد قباء",
+   "about": "فرع المزرعة من مقهى رو: جلسة خارجية بين النخل وإضاءة هادئة في الليل، وقهوة مختصة وكوكيز عجوة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Row%20Farm%20Madinah%20%D8%B1%D9%88%20%D9%81%D8%A7%D8%B1%D9%85",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "uhud-view",
+   "name": "إطلالة أحد",
+   "area": "حي العريض",
+   "about": "مطعم من دورين يطل على جبل أحد من فوق، وفي قائمته أطباق حجازية وعالمية. اطلب طاولة على الشباك قبل المغرب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9%20%D8%A3%D8%AD%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "agate",
+   "name": "أجيت",
+   "area": "القصواء، سطح مبنى الشرفة",
+   "about": "سقفه يفتح في الجو البارد ويقفل في الصيف. قائمة عالمية، وقريب منه ممشى الهجرة تكمل فيه السهرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Agate%20Madinah%20%D8%A3%D8%AC%D9%8A%D8%AA%20%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%A7%D8%A1",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "saraya-ward",
+   "name": "سرايا ورد",
+   "area": "مزرعة في حي قربان",
+   "about": "مشاوٍ وفتّات ومقبلات شامية في جلسات خارجية داخل مزرعة. أحلى وقته الليل، والحجز أريح في نهاية الأسبوع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7%20%D9%88%D8%B1%D8%AF%20%D9%82%D8%B1%D8%A8%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "moghul-room",
+   "name": "غرفة المغول",
+   "area": "حي بضاعة، على خطوات من المسجد النبوي",
+   "about": "مطعم هندي فتح قبل 36 سنة مع فندق الأوبروي، ومن طاولاته ترى ساحات المسجد النبوي ومظلاته. اطلب التندوري والبرياني، واختم بالكلفي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Moghul%20Room%20%D8%BA%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%BA%D9%88%D9%84%20%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D9%88%D9%8A%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "arabesque",
+   "name": "أرابيسك",
+   "area": "فندق شهد المدينة، حي بضاعة",
+   "about": "يطل على المسجد النبوي ومآذنه، وفيه ركن جلسة تراثية اسمه المركاز. الخميس ليلة مصرية، والمساء قهوة سعودية مع حلا شرقي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%B1%D8%A7%D8%A8%D9%8A%D8%B3%D9%83%20%D9%81%D9%86%D8%AF%D9%82%20%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "naseem-terrace",
+   "name": "تراس نسيم",
+   "area": "سطح فندق المناخة روتانا",
+   "about": "جلسة على السطح تطل على المسجد النبوي، لقهوة ومعجنات وساندويتشات خفيفة. اتصل بالفندق قبلها، لأن صفحته ما تذكر أوقات العمل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Naseem%20Terrace%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D8%A9%20%D8%B1%D9%88%D8%AA%D8%A7%D9%86%D8%A7%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "cafe-najd",
+   "name": "مقهى نجد",
+   "area": "فندق هيلتون المدينة",
+   "about": "قهوة وعصيرات ومعجنات وأنت تشوف المسجد النبوي من مكانك. يفتح يوميًا من 10 صباحًا إلى 11:45 مساءً.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Najd%20%D9%87%D9%8A%D9%84%D8%AA%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "beit-ward",
+   "name": "بيت ورد",
+   "area": "بوليفارد العروبة، حي الراية",
+   "about": "جلسته الخارجية تطل على جبل أحد، برذاذ في الصيف ودفايات في الشتاء. فطوره فطاير شامية وفلافل، وللغداء أوزي بالفرن وكباب بالكرز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D9%88%D8%B1%D8%AF%20%D8%A8%D9%88%D9%84%D9%8A%D9%81%D8%A7%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "matal",
+   "name": "المطل",
+   "area": "مطل العزيزية",
+   "about": "مكان مرتفع يكشف جزءًا من المدينة، وفيه ساحات ومسارات مشي ودراجات ومقاهٍ ومطاعم كثيرة. تلقى فيه قهوة مختصة وبقلاوة وآيسكريم، وللأطفال صالة ألعاب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "quba-boulevard",
+   "name": "بوليفارد قباء",
+   "area": "طريق قباء النازل جنوبًا، على نحو 3.3 كم من مسجد قباء",
+   "about": "صف مطاعم ومقاهٍ بجلسات داخلية وخارجية تطل على طريق قباء، والرذاذ يخفف الحر. يناسب جمعة كل واحد فيها يبي أكلًا مختلفًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D9%84%D9%8A%D9%81%D8%A7%D8%B1%D8%AF%20%D9%82%D8%A8%D8%A7%D8%A1%20Quba%20Boulevard%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "etruh",
+   "name": "عطرة",
+   "area": "جادة قباء، حي الجمعة",
+   "about": "مشروباته من ورد المدينة ونعناعها، ومعها شابورة. فيه أيضًا تشيز كيك بالتمر وشاي بالليمونية والورد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Etruh%20Cafe%20%D8%B9%D8%B7%D8%B1%D8%A9%20%D8%AC%D8%A7%D8%AF%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "muthallathat",
+   "name": "مثلثات ومثلجات",
+   "area": "جادة قباء",
+   "about": "محل صغير للبف والمنتو والفرموزة، تأخذها وتكمل مشيك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AB%D9%84%D8%AB%D8%A7%D8%AA%20%D9%88%D9%85%D8%AB%D9%84%D8%AC%D8%A7%D8%AA%20%D8%AC%D8%A7%D8%AF%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kaffa",
+   "name": "كفة",
+   "area": "قرب باب 333 في المسجد النبوي، وله فرع في طريق قباء",
+   "about": "محمصة محلية قريبة من الساحات، تناسب قهوة سريعة بين صلاتين. فيه أم علي على طريقة التوست الفرنسي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Kaffa%20Kiffa%20Roastery%20%D9%83%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "raslania",
+   "name": "رسلانية",
+   "area": "المدينة المنورة",
+   "about": "قهوة سعودية ولاتيه بالكليجا والهيل، ودلال تذكارية تأخذها معك. مفتوح 24 ساعة وفيه جلسات خارجية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Raslania%20%D8%B1%D8%B3%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "social-farm",
+   "name": "سوشال فارم",
+   "area": "المدينة المنورة",
+   "about": "وجهة أكل فيها مطاعم ومحلات كثيرة في مكان واحد، تعمل طول السنة. من 5 مساءً إلى 3 فجرًا حسب صفحة روح السعودية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Social%20Farm%20Madinah%20%D8%B3%D9%88%D8%B4%D8%A7%D9%84%20%D9%81%D8%A7%D8%B1%D9%85",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dates-coffee-fest",
+   "name": "مهرجان التمر والقهوة",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "موسم قصير في الحي من 20 إلى 25 فبراير، فيه تحميص حي للقهوة ومسابقات ومنتجات مزارعي المدينة. فرصة تذوق أصناف التمر مع قهوة محمصة قدامك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "row-hayy",
+   "name": "رو الحي",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "فرع رو داخل الحي، قهوة مختصة في أجواء مدينية. خلّه بداية الجولة أو ختامها بين بيوت المغيسلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%88%20%D8%A7%D9%84%D8%AD%D9%8A%20ROW%20Al%20Hayy%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B3%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dar-basma",
+   "name": "دار بسمة",
+   "area": "مشروع الحي، المغيسلة",
+   "about": "سفرة حساوية بلمسة حديثة، وجلساته مرتبة للعائلات والمجموعات. احجز قبل ما تروح، لأن الحجز مباشرة مع المطعم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D8%A8%D8%B3%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aryaf-taibah",
+   "name": "أرياف طيبة",
+   "area": "حي العيون",
+   "about": "مزرعة تمور قريبة من جبل أحد، فيها جلسات تحت النخل ومقاهٍ وألعاب للأطفال ومحل تمر وعسل. تفتح من العصر إلى ما بعد منتصف الليل، وخذ معك نقدًا لأن الشبكة ما تشتغل دائمًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%81%20%D8%B7%D9%8A%D8%A8%D8%A9%20%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "durrat-madinah",
+   "name": "مطعم منتزه درة المدينة",
+   "area": "حي مذينب",
+   "about": "المنتزه نفسه داخل نخل، وفيه مطعم يقدم طاجنًا مغربيًا ومشاوي وحمصًا وباستا. يلعب العيال في الزحليقة المائية وأنت على قهوة وكيكة فستق في الجلسة الخارجية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D8%AF%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "madinah-rose",
+   "name": "آيسكريم ورد المدينة",
+   "area": "قرب باب 341 في المسجد النبوي",
+   "about": "آيسكريم بالورد المديني وفوقه بتلات ورد تؤكل، وعندهم موهيتو ورد. مفتوح 24 ساعة، فتقدر تمر عليه بعد العشاء أو بعد الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Madinah%20Rose%20Ice%20Cream%20%D8%A2%D9%8A%D8%B3%D9%83%D8%B1%D9%8A%D9%85%20%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ajwatak",
+   "name": "عجوتك",
+   "area": "جادة أحد، شارع الملك فهد",
+   "about": "محل آيسكريم مشهور بنكهة العجوة، ومعه قهوة سعودية. وقفة خفيفة وأنت تمشي الجادة من المسجد النبوي إلى ساحة شهداء أحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D9%8A%D8%B3%D9%83%D8%B1%D9%8A%D9%85%20%D8%B9%D8%AC%D9%88%D8%AA%D9%83%20%D8%AC%D8%A7%D8%AF%D8%A9%20%D8%A3%D8%AD%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "soul-coffee",
+   "name": "سول",
+   "area": "عند حديقة الملك فهد المركزية",
+   "about": "مقهى كله ضوء، يقدم V60 حارًا وباردًا وقهوة سعودية. الغريب عنده دونات بالزعتر والشوكولاتة وتشيز كيك بالرمان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%84%20%D9%82%D9%87%D9%88%D8%A9%20%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20Soul%20Specialty%20Coffee%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bino",
+   "name": "بينو",
+   "area": "حي مهزور",
+   "about": "بيتزا نابولي على الحطب بين جدران من حجر الحرة. ومع أنه إيطالي يستقبلك بقهوة سعودية وتمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%8A%D9%86%D9%88%20Bino%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ulus",
+   "name": "أولوس",
+   "area": "الرواق بوليفارد، قرب مسجد القبلتين",
+   "about": "مطعم تركي فتح في 2024، وأقوى ما عنده اللحم بعجين والبيدا بالجبن واللحم. للفطور فيه منمن ومهلمة، ويفتح من 6:30 صباحًا إلى 2 بعد منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%88%D9%84%D9%88%D8%B3%20Ulus%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "layali-october",
+   "name": "ليالي أكتوبر",
+   "area": "شارع زبيرة الرومية",
+   "about": "قهوة مصرية بكراسي خشب قديمة وجلسات خارجية وصوت أم كلثوم وعبدالحليم. اطلب صينية الفطور المصري، ومعها شاي التلقيمة الثقيل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1%20%D9%82%D9%87%D9%88%D8%A9%20%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+   "page": "https://madinah.naifalduraywish.com/eat.html"
+  }
+ ]
+}

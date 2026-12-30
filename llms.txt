@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن المدينة
+
+> دليل مستقل عن المدينة المنورة في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://madinah.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [يوم واحد في المدينة المنورة](https://madinah.naifalduraywish.com/one-day.html): رتبناها على أوقات الفتح والحر، وموعد الروضة هو الأساس.
+- [أوقات معالم المدينة المنورة وأسعار التذاكر في جدول واحد](https://madinah.naifalduraywish.com/hours-tickets.html): أغلب معالم المدينة المنورة مجانية، والفرق في الوقت والحجز.
+- [وين أفطر في المدينة المنورة؟](https://madinah.naifalduraywish.com/breakfast.html): 13 مكانًا، من محل فول عمره 45 سنة إلى فطور تحت النخل.
+- [وين آكل أكل مديني؟](https://madinah.naifalduraywish.com/madini-food.html): تسعة أطباق تعرفها قبل ما تطلب، وسبعة أماكن تبدأ منها.
+- [مقاهي المدينة المنورة](https://madinah.naifalduraywish.com/cafes.html): على المسجد النبوي، أو بين النخل، أو من مكان يكشف المدينة.
+- [وين أودي العيال في المدينة المنورة؟](https://madinah.naifalduraywish.com/kids.html): طيور يطعمونها، وقطار قديم، ونخل يركضون تحته.
+- [أفضل وقت لزيارة المدينة المنورة وفعاليات شتاء 2027](https://madinah.naifalduraywish.com/best-time.html): الشتاء أريح، ورمضان له شعور ثاني وزحام ثاني.
+- [المواصلات في المدينة المنورة](https://madinah.naifalduraywish.com/getting-around.html): باص من المطار 24 ساعة، وقطار من مكة في أقل من 3 ساعات.
+- [تمور المدينة المنورة](https://madinah.naifalduraywish.com/dates.html): العجوة مدوّرة والصفاوي طويل، وهذا نصف الدرس.
+- [وش تشتري من المدينة المنورة؟](https://madinah.naifalduraywish.com/gifts.html): أشياء من شغل المدينة نفسها، غير السبحة المستوردة.
+- [مشروع الحي في المغيسلة](https://madinah.naifalduraywish.com/al-hayy.html): بيوت مرممة وممرات بلا سيارات، والباقي يفتح إلى الفجر.
+- [ليش سميت المدينة المنورة؟](https://madinah.naifalduraywish.com/about-madinah.html): واحة بين حرّتين، وأسماء كثيرة.
+- [وادي الجن بالمدينة المنورة](https://madinah.naifalduraywish.com/wadi-jinn.html): طريق نازل تشوفه صاعدًا، وحمم مشت 23 كيلومترًا.
+
+## معالم
+- [المسجد النبوي](https://madinah.naifalduraywish.com/prophets-mosque.html): 10 مآذن، وسقف يفتح، ومظلات تطوي نفسها قبل الغروب.
+- [الروضة الشريفة](https://madinah.naifalduraywish.com/rawdah.html): مساحة صغيرة بين بيته ﷺ ومنبره، ولها موعد.
+- [البقيع في المدينة المنورة](https://madinah.naifalduraywish.com/baqi.html): مقبرة أهل المدينة من أول الإسلام إلى اليوم.
+- [مسجد قباء](https://madinah.naifalduraywish.com/quba-mosque.html): أول مسجد في الإسلام، وحوله نخل وآبار أغلب الناس تمر عنها.
+- [جادة قباء ومسجد الجمعة](https://madinah.naifalduraywish.com/quba-avenue.html): 3 كيلومترات للمشاة، تمر فيها على موضع أول جمعة بعد الهجرة.
+- [جبل أحد وجبل الرماة ومقبرة الشهداء](https://madinah.naifalduraywish.com/uhud.html): جبل طوله 7 كيلومترات، وتل صغير قدامه غيّر نتيجة معركة.
+- [مسجد القبلتين والمساجد السبعة وموقع الخندق](https://madinah.naifalduraywish.com/qiblatayn-khandaq.html): مكانان بينهما كيلومتر، تزورهما في ساعة وربع.
+- [محطة سكة حديد الحجاز بالمدينة](https://madinah.naifalduraywish.com/hejaz-railway.html): آخر محطة في خط قادم من دمشق، وصارت متحفًا.
+- [مجمع طباعة المصحف في المدينة](https://madinah.naifalduraywish.com/quran-printing-complex.html): المكان الذي خرج منه المصحف الذي في يدك.
+- [ميقات ذي الحليفة (أبيار علي)](https://madinah.naifalduraywish.com/miqat.html): من هنا يُحرم أهل المدينة ومن مر بها.
+- [متاحف المدينة المنورة](https://madinah.naifalduraywish.com/museums.html): أيها تختار لو عندك ساعة، وأيها يستاهل المشوار.
+
+## فصول الدليل
+- [الرئيسية](https://madinah.naifalduraywish.com/): واجهة الدليل وفصوله
+- [أسئلة عن المدينة المنورة](https://madinah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم المدينة المنورة](https://madinah.naifalduraywish.com/landmarks.html): 22 معلمًا بمواقعها
+- [وين تاكل وتتقهوى](https://madinah.naifalduraywish.com/eat.html): 52 مكانًا للأكل والقهوة
+- [السفرة المدينية](https://madinah.naifalduraywish.com/food.html): 24 صنفًا ومكوناتها
+- [الحوش](https://madinah.naifalduraywish.com/people.html): العادات والحرف والكلمات
+- [الحرة والوادي](https://madinah.naifalduraywish.com/nature.html): الجبال والأودية والآبار
+- [الحكاية](https://madinah.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الأرض والتاريخ](https://madinah.naifalduraywish.com/history.html): السور والماء والحارات
+- [أشياء لا تعرفها](https://madinah.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المدينة بالأرقام](https://madinah.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [المسارات](https://madinah.naifalduraywish.com/routes.html): خمس خطط جاهزة
+- [الجديد والفعاليات](https://madinah.naifalduraywish.com/new.html): وش يصير الآن وقريبًا
+- [المجتمع](https://madinah.naifalduraywish.com/society.html): الأندية والتعليم والأعلام
+- [من صنع المدينة](https://madinah.naifalduraywish.com/products.html): 12 منتجًا ومن يصنعها
+- [فصّل رحلتك](https://madinah.naifalduraywish.com/trip.html): خطة على مقاسك
+- [الجولة](https://madinah.naifalduraywish.com/tour.html): أربعة دروب على مجسم الأرض
+- [قبل ما تجي](https://madinah.naifalduraywish.com/before.html): 11 شيئًا تعرفها قبل الزيارة
+- [عن الدليل](https://madinah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
