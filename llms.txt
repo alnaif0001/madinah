@@ -52,7 +52,7 @@
 - [المسارات](https://madinah.naifalduraywish.com/routes.html): خمس خطط جاهزة
 - [الجديد والفعاليات](https://madinah.naifalduraywish.com/new.html): وش يصير الآن وقريبًا
 - [المجتمع](https://madinah.naifalduraywish.com/society.html): الأندية والتعليم والأعلام
-- [من صنع المدينة](https://madinah.naifalduraywish.com/products.html): 12 منتجًا ومن يصنعها
+- [من صنع المدينة](https://madinah.naifalduraywish.com/products.html): 18 منتجًا ومن يصنعها
 - [فصّل رحلتك](https://madinah.naifalduraywish.com/trip.html): خطة على مقاسك
 - [الجولة](https://madinah.naifalduraywish.com/tour.html): أربعة دروب على مجسم الأرض
 - [قبل ما تجي](https://madinah.naifalduraywish.com/before.html): 11 شيئًا تعرفها قبل الزيارة
