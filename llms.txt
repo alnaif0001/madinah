@@ -40,20 +40,21 @@
 ## فصول الدليل
 - [الرئيسية](https://madinah.naifalduraywish.com/): واجهة الدليل وفصوله
 - [أسئلة عن المدينة المنورة](https://madinah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
-- [معالم المدينة المنورة](https://madinah.naifalduraywish.com/landmarks.html): 22 معلمًا بمواقعها
+- [معالم المدينة المنورة](https://madinah.naifalduraywish.com/landmarks.html): 29 معلمًا مع خيبر
 - [وين تاكل وتتقهوى](https://madinah.naifalduraywish.com/eat.html): 52 مكانًا للأكل والقهوة
 - [السفرة المدينية](https://madinah.naifalduraywish.com/food.html): 24 صنفًا ومكوناتها
 - [الحوش](https://madinah.naifalduraywish.com/people.html): العادات والحرف والكلمات
+- [خيبر](https://madinah.naifalduraywish.com/khaybar.html): الحصون والواحة والبراكين
 - [الحرة والوادي](https://madinah.naifalduraywish.com/nature.html): الجبال والأودية والآبار
-- [الحكاية](https://madinah.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الحكاية](https://madinah.naifalduraywish.com/story.html): 30 محطة وصور قديمة
 - [الأرض والتاريخ](https://madinah.naifalduraywish.com/history.html): السور والماء والحارات
-- [أشياء لا تعرفها](https://madinah.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
-- [المدينة بالأرقام](https://madinah.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
-- [المسارات](https://madinah.naifalduraywish.com/routes.html): خمس خطط جاهزة
+- [أشياء لا تعرفها](https://madinah.naifalduraywish.com/secrets.html): 30 معلومة قصيرة
+- [المدينة بالأرقام](https://madinah.naifalduraywish.com/numbers.html): 14 رقمًا بمصادرها
+- [المسارات](https://madinah.naifalduraywish.com/routes.html): ست خطط جاهزة
 - [الجديد والفعاليات](https://madinah.naifalduraywish.com/new.html): وش يصير الآن وقريبًا
 - [المجتمع](https://madinah.naifalduraywish.com/society.html): الأندية والتعليم والأعلام
 - [من صنع المدينة](https://madinah.naifalduraywish.com/products.html): 18 منتجًا ومن يصنعها
 - [فصّل رحلتك](https://madinah.naifalduraywish.com/trip.html): خطة على مقاسك
 - [الجولة](https://madinah.naifalduraywish.com/tour.html): أربعة دروب على مجسم الأرض
-- [قبل ما تجي](https://madinah.naifalduraywish.com/before.html): 11 شيئًا تعرفها قبل الزيارة
+- [قبل ما تجي](https://madinah.naifalduraywish.com/before.html): 12 شيئًا تعرفها قبل الزيارة
 - [عن الدليل](https://madinah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
